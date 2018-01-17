@@ -1,4 +1,3 @@
-# Overview
 This repository contains a set of bash scripts that may enhance your reMarkable experience
 
 ## Host
