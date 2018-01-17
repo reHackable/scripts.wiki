@@ -1,4 +1,4 @@
-> [Source](https://github.com/reHackable/scripts/blob/master/host/rezone.sh)
+> [Source](https://github.com/reHackable/scripts/blob/master/host/repush.sh)
 
 > Note: In order for this script to work, the reMarkable web interface must be enabled first under `device settings > storage`
 
