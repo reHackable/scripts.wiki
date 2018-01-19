@@ -21,24 +21,24 @@ SSH                     Devices SSH address (default 10.11.99.1)
 ### Examples
 Set timezone with the device attached trough USB
 ```
-bash rezone.sh
+$ bash rezone.sh
 ```
 
 Set timezone remotely (Where `192.168.42.255` is the ip of the device)
 ```
-bash rezone.sh 192.168.42.255
+$ bash rezone.sh 192.168.42.255
 ```
 
 Display the script usage as displayed above
 ```
-bash rezone.sh -h
+$ bash rezone.sh -h
 ```
 
 ```
-bash rezone.sh -help
+$ bash rezone.sh -help
 ```
 ```
-bash rezone.sh --help
+$ bash rezone.sh --help
 ```
 
 ### Usage Guide
@@ -58,7 +58,7 @@ Assuming our device is connected to the machine via USB, we can execute the scri
 > It is important to note, that the device must remain unlocked until the script has completed
 
 ```
-bash rezone.sh
+$ bash rezone.sh
 ```
 
 #### 3. Selecting the timezone
