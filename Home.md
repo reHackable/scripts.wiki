@@ -6,6 +6,7 @@ All scripts that fall under this category are host-sided scripts. In other words
 - [rezone.sh](rezone.sh)
 - [repush.sh](repush.sh)
 - [repull.sh](repull.sh)
+- [retext.sh](retext.sh)
 - [clean.sh](clean.sh)
 
 ## Troubleshooting
