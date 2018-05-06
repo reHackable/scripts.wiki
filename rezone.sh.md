@@ -1,7 +1,7 @@
 > [Source](https://github.com/reHackable/scripts/blob/master/host/rezone.sh)
 
-reZone is a small script that can set the timezone on your reMarkable according to the host, or specified timezone.
-This is done trough SSH by replacing the environmental `TZ` variable in `/etc/profile`.
+reZone is a small script that can set the timezone of your reMarkable according to the host, or specified timezone.
+This is achieved trough SSH by replacing the environmental `TZ` variable in `/etc/profile`.
 
 ### Dependencies
 In order for this script to function as intended, the following software must be available on the host machine
@@ -19,7 +19,7 @@ SSH                     Devices SSH address (default 10.11.99.1)
 ```
 
 ### Examples
-Set timezone with the device attached trough USB
+Set timezone via USB
 ```
 $ bash rezone.sh
 ```
@@ -29,11 +29,10 @@ Set timezone remotely (Where `192.168.42.255` is the ip of the device)
 $ bash rezone.sh 192.168.42.255
 ```
 
-Display the script usage as displayed above
+Display the script usage as displayed in [usage](#usage)
 ```
 $ bash rezone.sh -h
 ```
-
 ```
 $ bash rezone.sh -help
 ```
@@ -45,7 +44,7 @@ $ bash rezone.sh --help
 This guide attempts to describe an typical execution of this script
 
 #### 1. Downloading/Installing the script
-To download this script, we'll be using `wget`, a application present on most bash compatible systems by default
+To download this script, we will be using `wget`, an application present on most bash compatible systems by default
 ```
 wget https://github.com/reHackable/scripts/raw/master/host/rezone.sh
 ```
@@ -62,13 +61,13 @@ $ bash rezone.sh
 ```
 
 #### 3. Selecting the timezone
-The script will prompt the user to enter his desired timezone. If left empty, it will be set to the host timezone by default, as seen in parentheses (in the case of this example: `CET`) 
+The script will prompt the user to enter his desired timezone. If left empty, it will be set to the hosts timezone by default, as seen in parentheses (in the case of this example: `CET`)
 
 ```
 = reZone =
 ----------
 See https://en.wikipedia.org/wiki/List_of_tz_database_time_zones for possible timezones
-Set timezone to (CET): 
+Set timezone to (CET):
 ```
 
 We will proceed with the default host timezone by simply leaving the input blank
@@ -77,13 +76,9 @@ We will proceed with the default host timezone by simply leaving the input blank
 = reZone =
 ----------
 See https://en.wikipedia.org/wiki/List_of_tz_database_time_zones for possible timezones
-Set timezone to (CET): 
+Set timezone to (CET):
 
 Selected CET
 Attempting to establish connection with 10.11.99.1, please do not lock your device until the script has completed!
 Successfuly updated timezone to CET
 ```
-
-#### 4 Done
-The devices timezone has now been updated!
-  

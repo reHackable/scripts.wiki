@@ -2,7 +2,7 @@
 
 > Note: In order for this script to work, the reMarkable web interface must be enabled first under `device settings > storage`
 
-A host sided script that can download one or more documents from the reMarkable via the web client. Files can be downloaded trough USB, as well as remotely trough the `-r` option
+A host sided script that can download documents from the reMarkable via the web client. Files can be downloaded via USB or remote SSH.
 
 ### Dependencies
 In order for this script to function as intended, the following software must be available on the host machine
@@ -28,22 +28,22 @@ date. The first list entry represents the most recently updated document.
 ```
 
 ### Example:
-Download a document that goes by the name of test1 while the device is connected trough USB
+Download test via USB
 ```sh
-$ bash repull.sh /test1
+$ bash repull.sh /test
 ```
 The output will either be a PDF or a EPUB, depending on the document type
 
-Download test1 and /myfolder/test2 remotely. This example assumes the devices network ip is `10.0.0.43`.
+Download test and /myfolder/test2 remotely. This example assumes the devices network ip is `10.0.0.43`.
 ```sh
-$ bash repull.sh -r 10.0.0.43 /test1 /myfolder/test2
+$ bash repull.sh -r 10.0.0.43 /test /myfolder/test2
 ```
 
 ### Usage Guide
 This guide attempts to describe an typical execution of this script
 
 #### 1. Downloading/Installing the script
-To download this script, we'll be using `wget`, a application present on most bash compatible systems by default
+To download this script, we will be using `wget`, an application present on most bash compatible systems by default
 ```
 wget https://github.com/reHackable/scripts/raw/master/host/repull.sh
 ```
@@ -53,7 +53,7 @@ From here on, you may opt to copy the script to a path defined in the `$PATH` va
 #### 2. Executing the script
 > It is important to note, that the device must remain unlocked until the script has completed
 
-In this scenario we're going to remotely download `/Test/test`. For the sake of simplicity, we'll assume that the LAN ip of our device is `192.168.42.255`.
+In this scenario we're going to remotely download `/Test/test`. For the sake of simplicity, we'll assume that the IP of our device is `192.168.42.255`.
 
 > Note: Downloading may take significantly longer than uploading
 
@@ -72,6 +72,3 @@ Downloading...
 Test.pdf: Success
 Exit request sent.
 ```
-
-#### 3. Done
-The document should now appear on your host machine

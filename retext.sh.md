@@ -1,6 +1,6 @@
 > [Source](https://github.com/reHackable/scripts/blob/master/host/retext.sh)
 
-After applying new text settings on an epub, there is no official way to revert them back to its initial state. This obnoxious flaw can be solved by this host sided script, which reverts the text settings of one or more epubs back to default.
+After modifying the text settings on an EPUB, there is no official way to revert the EPUB to its initial state. This obnoxious flaw can be solved by this host sided script, which can revert the text settings of EPUBS back to their default.
 
 ### Dependencies
 In order for this script to function as intended, the following software must be available on the host machine
@@ -33,7 +33,7 @@ $ bash -r 192.168.42.255 retext.sh /Books/Book.epub
 This guide attempts to describe an typical execution of this script
 
 #### 1. Downloading/Installing the script
-To download this script, we'll be using `wget`, a application present on most bash compatible systems by default
+To download this script, we will be using `wget`, an application present on most bash compatible systems by default
 ```
 wget https://github.com/reHackable/scripts/raw/master/host/retext.sh
 ```
@@ -43,15 +43,12 @@ From here on, you may opt to copy the script to a path defined in the `$PATH` va
 #### 2. Executing the script
 > It is important to note, that the device must remain unlocked until the script has completed
 
-Assuming our device is connected via USB, we may execute the script on `/Diary.epub` and `/EE/Digital.epub`
+Assuming our device is connected via USB, we may execute the script on `/Foo.epub` and `/Foo/Bar.epub`
 ```
-$ retext /Diary.epub /EE/Digital.epub
+$ retext /Foo.epub /Foo/Bar.epub
 Attempting to establish connection with the device...
 Successfully established connection, please do not lock your device until the script has completed!
 Resetting epub(s)...
 Applying changes...
 Done
 ```
-
-#### 3. Done
-If all steps have been followed correctly, the device interface has restarted and the text settings epubs have been successfully reverted to default. Note that the epubs may take a while to load as their cache has been cleared.

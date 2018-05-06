@@ -1,7 +1,7 @@
 This repository contains a set of bash scripts that may enhance your reMarkable experience
 
 ## Host
-All scripts that fall under this category are host-sided scripts. In other words, these scripts are executed on your PC, not your reMarkable. Host scripts will however in most cases require connection to your reMarkable, either trough USB or Wireless.
+All scripts that fall under this category are host-sided scripts. In other words, these scripts are executed on your PC, not your reMarkable. Host scripts will, in most cases, require connection to your reMarkable, either trough USB or Wireless.
 
 - [rezone.sh](rezone.sh)
 - [repush.sh](repush.sh)
@@ -12,7 +12,7 @@ All scripts that fall under this category are host-sided scripts. In other words
 ## Troubleshooting
 
 ### The WiFi switch in the settings menu is unresponsive!
-This issue should not occur in first place and is likely a result of a premature script end. To fix this, simply unblock the wireless device using `rfkill`.
+This issue is likely a result of a premature script end. To fix this, simply unblock the wireless device using `rfkill`.
 
 ```bash
 $ ssh root@10.11.99.1
@@ -21,7 +21,7 @@ $ ssh root@10.11.99.1
 ┏━┛┣╸ ┣┳┛┃ ┃   ┃╺┓┣┳┛┣━┫┃┏┛┃ ┃ ┣━┫┗━┓
 ┗━╸┗━╸╹┗╸┗━┛   ┗━┛╹┗╸╹ ╹┗┛ ╹ ╹ ╹ ╹┗━┛
 remarkable: ~/ rfkill unblock 0
-``` 
+```
 
 Then restart xochitl, or simply reboot the device
 ```bash

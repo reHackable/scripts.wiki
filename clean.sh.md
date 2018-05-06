@@ -33,7 +33,7 @@ $ bash clean.sh 192.168.42.255
 This guide attempts to describe an typical execution of this script
 
 #### 1. Downloading/Installing the script
-To download this script, we'll be using `wget`, a application present on most bash compatible systems by default
+To download this script, we will be using `wget`, an application present on most bash compatible systems by default
 ```
 wget https://github.com/reHackable/scripts/raw/master/host/clean.sh
 ```
@@ -56,10 +56,10 @@ Search for metadata from deleted documents [y/N]: y
 ```
 In this case, we're willing to delete metedata of deleted files, so we'll enter `y` for yes.
 
-The script will now search for metadata with `"deleted": true`. Results are then listen and you'll be asked to confirm your actions
+The script will now search for metadata with `"deleted": true`. Results are then listen and we'll be asked to confirm our actions.
 
 ```
-The following deleted documents have been found: 
+The following deleted documents have been found:
 
     /home/root/.local/share/remarkable/xochitl/b5bd7837-09d6-47db-86b7-e431cb72930e.metadata
 
@@ -71,7 +71,7 @@ By entering `y`, the above listed metadata files will be removed
 
 The script then asks whether to look for files that have no metadata assigned
 ```
-Search for files and directories without metadata [y/N]: 
+Search for files and directories without metadata [y/N]:
 ```
 
 Once again we agree by entering `y`. Shall the script find any documents, they'll be listed in similar manor as the metadata files have been above.
@@ -82,6 +82,3 @@ Searching for junk...
 
 No deleted documents found, nothing to clean here...
 ```
-
-#### 3. Done
-If all steps have been followed correctly, there should be no document junk left on your device.
