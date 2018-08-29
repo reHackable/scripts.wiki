@@ -1,4 +1,4 @@
-> [Source](https://github.com/reHackable/scripts/blob/master/host/clean.sh)
+> [Source](https://github.com/reHackable/scripts/blob/master/host/reclean.sh)
 
 A host sided script that removes unwanted junk on your reMarkable.
 
@@ -10,7 +10,7 @@ In order for this script to function as intended, the following software must be
 
 ### Usage:
 ```
-Usage: clean.sh [-h | ssh address]
+Usage: reclean.sh [-h | ssh address]
 
 Options:
 -h			Display script usage
@@ -21,12 +21,12 @@ ip			SSH address of the device (default set to 10.11.99.1)
 
 Clean with the device connected via USB
 ```
-$ bash clean.sh
+$ bash reclean.sh
 ```
 
 Clean the device remotely (Where `192.168.42.255` is the ip of the device)
 ```
-$ bash clean.sh 192.168.42.255
+$ bash reclean.sh 192.168.42.255
 ```
 
 ### Usage Guide
@@ -35,7 +35,7 @@ This guide attempts to describe an typical execution of this script
 #### 1. Downloading/Installing the script
 To download this script, we will be using `wget`, an application present on most bash compatible systems by default
 ```
-wget https://github.com/reHackable/scripts/raw/master/host/clean.sh
+wget https://github.com/reHackable/scripts/raw/master/host/reclean.sh
 ```
 
 From here on, you may opt to copy the script to a path defined in the `$PATH` variable so that it can be executed directly from the terminal
@@ -45,7 +45,7 @@ From here on, you may opt to copy the script to a path defined in the `$PATH` va
 
 Assuming our device is connected via USB, we may execute the script with no arguments provided
 ```
-bash clean.sh
+bash reclean.sh
 Attempting to establish connection with the device...
 Successfully established connection, please do not lock your device until the script has completed!
 ```
