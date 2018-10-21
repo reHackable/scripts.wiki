@@ -60,16 +60,7 @@ In this scenario we are going to remotely push test.pdf to the device. For the s
 
 ```
 bash repush.sh -r 192.168.42.255 test.pdf
-
-Successfully established connection, please do not lock your device until the script has completed!
-
-========================
-Initiating file transfer
-========================
-
-Pushing 'Test.pdf'...
-Test.pdf: Success
-
+test.pdf                                                                                                                                                      100%   70MB   4.9MB/s   00:14
 Exit request sent.
 Successfully transferred 1 out of 1 documents
 ```
