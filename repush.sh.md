@@ -53,7 +53,7 @@ wget https://github.com/reHackable/scripts/raw/master/host/repush.sh
 From here on, you may opt to copy the script to a path defined in the `$PATH` variable so that it can be executed directly from the terminal
 
 #### 2. Executing the script
-> It is important to note, that the device must remain unlocked until the script has completed
+> The device must remain unlocked until the script has completed
 
 In this scenario we are going to remotely push test.pdf to the device. For the sake of simplicity, we will assume that the IP of our device is `10.0.0.43`
 
