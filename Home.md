@@ -1,7 +1,13 @@
-This repository contains a set of bash scripts that may enhance your reMarkable experience
+Welcome to the reHackable scripts wiki!
 
-## Host
-All scripts that fall under this category are host-sided scripts. In other words, these scripts are executed on your PC, not your reMarkable. Host scripts will, in most cases, require connection to your reMarkable, either trough USB or Wireless.
+## Overview
+
+The reHackable scripts repository provides a set of bash scripts primarily aimed to increase productivity for Linux and OSX enthusiasts that own a reMarkable tablet.
+
+The repository provides a broad range of scripts, ranging from simple patchers meant to fix obnoxious little flaws, all the way to push and pull scripts that can transfer documents from- and to the reMarkable from the bash command line.
+
+## Host scripts
+Host scripts are meant to be executed on the host device and will frequently require a connection the device either locally via USB, or wirelessly via SSH.
 
 - [rezone.sh](rezone.sh)
 - [repush.sh](repush.sh)
@@ -27,5 +33,3 @@ Then restart xochitl, or simply reboot the device
 ```bash
 remarkable: ~/ systemctl restart xochitl
 ```
-
-Now the wireless switch should be fully responsive again!
