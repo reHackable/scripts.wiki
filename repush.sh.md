@@ -63,12 +63,6 @@ bash repush.sh -r 10.0.0.43 test.pdf
 Successfully established connection, please do not lock your device until the script has completed!
 
 ========================
-Initiating file transfer
-========================
-
-Pushing 'Test.pdf'...
-Test.pdf: Success
-
 Exit request sent.
 Successfully transferred 1 out of 1 documents
 ```

@@ -13,7 +13,7 @@ Host scripts are meant to be executed on the host device and will frequently req
 - [repush.sh](repush.sh)
 - [repull.sh](repull.sh)
 - [retext.sh](retext.sh)
-- [clean.sh](clean.sh)
+- [reclean.sh](reclean.sh)
 
 ## Troubleshooting
 
