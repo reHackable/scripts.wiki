@@ -2,10 +2,9 @@
 
 > Note: In order for this script to work, the reMarkable web interface must be enabled first under `device settings > storage`
 
-A host sided script that can push documents to the reMarkable tablet via USB or remote SSH.
+RePush serves as a tool that can transfer one or more documents from the bash/shell command line.
 
 ### Dependencies
-In order for this script to function as intended, the following software must be available on the host machine
 
 - [cURL](https://curl.haxx.se/)
 - [ssh](https://www.openssh.com/)
@@ -33,20 +32,20 @@ Push test1.pdf and test2.pdf via USB
 ```sh
 $ bash repush.sh test1.pdf test2.pdf
 ```
-Push test1.pdf and test2.pdf remotely. This example assumes the devices network ip is `10.0.0.43`.
+Bulk push test1.pdf and test2.pdf remotely. This example assumes the devices network ip is `10.0.0.43`.
 ```sh
 $ bash repush.sh -r 10.0.0.43 test1.pdf test2.pdf
 ```
-Push test1.pdf and test2.pdf to /Test/Directory/
+Bulk push test1.pdf and test2.pdf to /Test/Directory/
 ```sh
 $ bash repush.sh -o /Test/Directory test1.pdf test2.pdf
 ```
 
 ### Usage Guide
-This guide attempts to describe an typical execution of this script
+This guide attempts to describe a typical execution of this script
 
 #### 1. Downloading/Installing the script
-To download this script, we will be using `wget`, an application present on most bash compatible systems by default
+To download this script, use wget:
 ```
 wget https://github.com/reHackable/scripts/raw/master/host/repush.sh
 ```
@@ -56,10 +55,10 @@ From here on, you may opt to copy the script to a path defined in the `$PATH` va
 #### 2. Executing the script
 > It is important to note, that the device must remain unlocked until the script has completed
 
-In this scenario we are going to remotely push test.pdf to the device. For the sake of simplicity, we will assume that the IP of our device is `192.168.42.255`
+In this scenario we are going to remotely push test.pdf to the device. For the sake of simplicity, we will assume that the IP of our device is `10.0.0.43`
 
 ```
-bash repush.sh -r 192.168.42.255 test.pdf
+bash repush.sh -r 10.0.0.43 test.pdf
 
 Successfully established connection, please do not lock your device until the script has completed!
 
