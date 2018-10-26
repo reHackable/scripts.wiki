@@ -28,7 +28,7 @@ Options:
 ```
 
 ### Examples
-Push test1.pdf and test2.pdf via USB
+Bulk push test1.pdf and test2.pdf via USB
 ```sh
 $ bash repush.sh test1.pdf test2.pdf
 ```
