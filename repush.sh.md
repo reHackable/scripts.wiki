@@ -1,6 +1,6 @@
 > [Source](https://github.com/reHackable/scripts/blob/master/host/repush.sh)
 
-> Note: In order for this script to work, the reMarkable web interface must be enabled first under `device settings > storage`
+> Note: In order for this script to work, the reMarkable web interface must be enabled first under `Device Settings > Storage`
 
 rePush serves as a tool that can transfer one or more documents from the command line.
 
@@ -15,6 +15,18 @@ rePush serves as a tool that can transfer one or more documents from the command
 * PDF
 * EPUB
 
+### Installation
+
+To obtain the latest copy of the script:
+```
+$ wget https://github.com/reHackable/scripts/raw/master/host/repush.sh
+```
+
+If desired, one may opt to copy the script to a path defined in the `$PATH` variable (such as `/usr/local/bin/` so that it can be executed directly from the commandline:
+```
+# cp repush.sh /usr/local/bin
+# chmod +x /usr/local/bin/repush.sh
+```
 
 ### Usage
 ```
@@ -28,38 +40,36 @@ Options:
 ```
 
 ### Examples
-Bulk push test1.pdf and test2.pdf via USB
+
+Bulk push `1.pdf` and `2.pdf` via USB
 ```sh
-$ bash repush.sh test1.pdf test2.pdf
+$ bash repush.sh 1.pdf 2.pdf
 ```
-Bulk push test1.pdf and test2.pdf remotely. This example assumes the devices network ip is `10.0.0.43`.
+
+Bulk push `1.pdf` and `2.pdf` remotely, assuming the device ip is `10.0.0.43`.
 ```sh
-$ bash repush.sh -r 10.0.0.43 test1.pdf test2.pdf
+$ bash repush.sh -r 10.0.0.43 1.pdf 2.pdf
 ```
-Bulk push test1.pdf and test2.pdf to /Test/Directory/
+
+Bulk push `1.pdf` and `2.pdf` to `/Folder`
 ```sh
-$ bash repush.sh -o /Test/Directory test1.pdf test2.pdf
+$ bash repush.sh -o /Folder 1.pdf 2.pdf
 ```
 
-### Usage Guide
-This guide attempts to describe a typical execution of this script
+### FAQ
 
-#### 1. Downloading/Installing the script
-To download this script, use wget:
-```
-wget https://github.com/reHackable/scripts/raw/master/host/repush.sh
-```
+**Q**: Where do I obtain the device's IP in order to push remotely?
 
-From here on, you may opt to copy the script to a path defined in the `$PATH` variable so that it can be executed directly from the terminal
+**A**: On your remarkable, go to `Device Settings > About` and go to the `Copyrights and licenses` tab. From there got to `General Information`. The remote IP address will be listed at the bottom of the text (The IP address that isn't `10.11.99.1`).
 
-#### 2. Executing the script
-> The device must remain unlocked until the script has completed
+---
 
-In this scenario we are going to remotely push test.pdf to the device. For the sake of simplicity, we will assume that the IP of our device is `10.0.0.43`
+**Q**: Do I have to create a directory prior pushing files to it?
 
-```
-bash repush.sh -r 10.0.0.43 test.pdf
-test.pdf                            100%   70MB   4.9MB/s   00:14
-Exit request sent.
-Successfully transferred 1 out of 1 documents
-```
+**A**: Yes, at the moment repush will not establish a new directory if it isn't already present. Attempting to push to a directory that hasn't been created yet will fail.
+
+Implementing this feature could require significant effort due to the fact the the WebUI does not provide an option to create a new directory. None of the current maintainers see this flaw to be significant enough to consider an implementation any time soon. Although we will gladly accept code contributions that would implement this feature.
+
+### Issues
+
+Should an issue arise that has not been covered throughout this wiki entry, feel free to [submit an issue](https://github.com/reHackable/scripts/issues/new). We will try our best to respond in time, but would also like to remind everyone that this is voluntary work, and people are busy!
