@@ -2,73 +2,59 @@
 
 > Note: In order for this script to work, the reMarkable web interface must be enabled first under `device settings > storage`
 
-A host sided script that can download documents from the reMarkable via the web client. Files can be downloaded via USB or remote SSH.
+A host sided script that can download documents and directories from the reMarkable via the web client and SSH. Files can be downloaded via USB or remotely.
 
 ### Dependencies
-In order for this script to function as intended, the following software must be available on the host machine
 
-- [cURL](https://curl.haxx.se/)
+- [wget](https://www.gnu.org/software/wget/)
 - [ssh](https://www.openssh.com/)
 - [nc](https://en.wikipedia.org/wiki/Netcat)
 
 ### Usage:
 ```
-repull: No document names provided
-Usage: repull.sh [-o out] [-r ip] [-p port] docname1 [docname2 ...]
+Usage: repull.sh [-d] [-o out] [-r ip] [-p port] path [path ...]
 
 Options:
--o                      Output file or directory
--r                      Pull remotely via ssh tunneling
--r                      Pull remotely via ssh tunneling
--p                      If -r has been given, this option defines port to which the webui will be tunneled (default 9000)
-
-If multiple documents share the same name, the script will prompt you
-to select one or more documents from a list that is sorted by modification
-date. The first list entry represents the most recently updated document.
+-o			Output file or directory
+-d			Recursively pull directories
+-r			Pull remotely via ssh tunneling
+-p			If -r has been given, this option defines port to which the webui will be tunneled (default 9000)
 ```
 
 ### Example:
-Download test via USB
+Download `my-document` via USB
 ```sh
-$ bash repull.sh /test
+$ bash repull.sh /my-document
 ```
 The output will either be a PDF or a EPUB, depending on the document type
 
-Download test and /myfolder/test2 remotely. This example assumes the devices network ip is `10.0.0.43`.
+Download `mydocument` and `/myfolder/mydocument` remotely, assuming the ip is `10.0.0.43`
 ```sh
 $ bash repull.sh -r 10.0.0.43 /test /myfolder/test2
 ```
 
-### Usage Guide
-This guide attempts to describe an typical execution of this script
-
-#### 1. Downloading/Installing the script
-To download this script, we will be using `wget`, an application present on most bash compatible systems by default
-```
-wget https://github.com/reHackable/scripts/raw/master/host/repull.sh
+Download the entire `myfolder/` directory
+```sh
+$ bash repull.sh -d /myfolder/
 ```
 
-From here on, you may opt to copy the script to a path defined in the `$PATH` variable so that it can be executed directly from the terminal
+### FAQ
 
-#### 2. Executing the script
-> It is important to note, that the device must remain unlocked until the script has completed
+**Q**: Where do I obtain the device's IP in order to push remotely?
 
-In this scenario we're going to remotely download `/Test/test`. For the sake of simplicity, we'll assume that the IP of our device is `192.168.42.255`.
+**A**: On your remarkable, go to `Device Settings > About` and go to the `Copyrights and licenses` tab. From there got to `General Information`. The remote IP address will be listed at the bottom of the text (The IP address that isn't `10.11.99.1`).
 
-> Note: Downloading may take significantly longer than uploading
+---
 
+**Q**: How can I download a directory or file that contains spaces in its name?
+
+**A**: Quotations marks should be used to escape characters. For instance, the following:
+```sh
+$ bash repull.sh "/my folder/my doc"
 ```
-bash repull.sh -r 192.168.42.255 /Test/test
 
-Attempting to establish connection with the device...
-Successfully established connection, please do not lock your device until the script has completed!
-repull: Checking device for documents...
-Searching for /Library/CS/Embedded Systems/Test...
-Document found!
-Downloading...
-  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
-                                 Dload  Upload   Total   Spent    Left  Speed
-100 17.2M  100 17.2M    0     0   288k      0  0:01:01  0:01:01 --:--:-- 4717k
-Test.pdf: Success
-Exit request sent.
-```
+would download `/my folder/my doc`
+
+### Issues
+
+Should an issue arise that has not been covered throughout this wiki entry, feel free to [submit an issue](https://github.com/reHackable/scripts/issues/new). We will try our best to respond in time, but would also like to remind everyone that this is voluntary work, and people are busy!
