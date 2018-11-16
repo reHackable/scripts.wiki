@@ -30,13 +30,15 @@ If desired, one may opt to copy the script to a path defined in the `$PATH` vari
 
 ### Usage
 ```
-Usage: repush.sh [-o output] [-d] [-r ip] [-p port] doc1 [doc2 ...]
+Usage: repush.sh [-v] [-h] [-o output] [-d] [-r ip] [-p port] doc1 [doc2 ...]
 
 Options:
+-v			Display version and exit
+-h			Display usage and exit
 -o			Output directory to which the provided files will be uploaded to
 -d			Delete file after successful push
 -r			Push remotely via ssh tunneling
--p			If -r has been given, this option defines port to which the webui will be tunneled (default 9000)
+-p			If -r has been given, this option defines the port to which the webui will be tunneled (default 9000)
 ```
 
 ### Examples
