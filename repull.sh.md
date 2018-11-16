@@ -12,11 +12,13 @@ A host sided script that can download documents and directories from the reMarka
 
 ### Usage:
 ```
-Usage: repull.sh [-d] [-o out] [-r ip] [-p port] path [path ...]
+Usage: repull.sh [-v] [-h] [-d] [-o out] [-r ip] [-p port] path [path ...]
 
 Options:
--o			Output file or directory
+-v			Display version and exit
+-h			Display usage and exit
 -d			Recursively pull directories
+-o			Output file or directory
 -r			Pull remotely via ssh tunneling
 -p			If -r has been given, this option defines port to which the webui will be tunneled (default 9000)
 ```
