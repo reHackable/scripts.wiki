@@ -10,10 +10,11 @@ In order for this script to function as intended, the following software must be
 
 ### Usage:
 ```
-Usage: reclean.sh [-h | ssh address]
+Usage: reclean.sh [-v | -h | ssh address]
 
 Options:
--h			Display script usage
+-v			Display version and exit
+-h			Display usage and exit
 ip			SSH address of the device (default set to 10.11.99.1)
 ```
 
