@@ -13,7 +13,8 @@ In order for this script to function as intended, the following software must be
 Usage: repull.sh [-h] [-r ssh_address] path_to_epub1 [path_to_epub2 ...]
 
 Options:
--h		Display this usage guide
+-v		Display version and exit
+-h		Display usage and exit
 -r		Access device remotely
 ```
 
