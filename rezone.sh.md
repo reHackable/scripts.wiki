@@ -11,11 +11,12 @@ In order for this script to function as intended, the following software must be
 
 ### Usage
 ```
-Usage: rezone.sh [SSH | -h | -help | --help]
+Usage: rezone.sh [SSH | -v | -version | --version | -h | -help | --help]
 
 Arguments:
-SSH                     Devices SSH address (default 10.11.99.1)
--h -help --help         Displays script usage (this)
+SSH			Devices SSH address (default 10.11.99.1)
+-v -version --version	Display version and exit
+-h -help --help		Display usage and exit
 ```
 
 ### Examples
