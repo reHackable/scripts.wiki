@@ -44,7 +44,7 @@ $ bash repull.sh -d /myfolder/
 
 **Q**: Where do I obtain the device's IP in order to push remotely?
 
-**A**: On your remarkable, go to `Device Settings > About` and go to the `Copyrights and licenses` tab. From there got to `General Information`. The remote IP address will be listed at the bottom of the text (The IP address that isn't `10.11.99.1`).
+**A**: On your remarkable, go to `Device Settings > About` and go to the `Copyrights and licenses` tab. From there go to `General Information`. The remote IP address will be listed at the bottom of the text (The IP address that isn't `10.11.99.1`).
 
 ---
 
