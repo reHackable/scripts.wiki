@@ -32,7 +32,7 @@ The output will either be a PDF or a EPUB, depending on the document type
 
 Download `mydocument` and `/myfolder/mydocument` remotely, assuming the ip is `10.0.0.43`
 ```sh
-$ bash repull.sh -r 10.0.0.43 /test /myfolder/test2
+$ bash repull.sh -r 10.0.0.43 /mydocument /myfolder/mydocument
 ```
 
 Download the entire `myfolder/` directory
