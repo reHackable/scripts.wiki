@@ -14,6 +14,7 @@ Host scripts are meant to be executed on the host device and will frequently req
 - [repull.sh](repull.sh)
 - [retext.sh](retext.sh)
 - [reclean.sh](reclean.sh)
+- [resnap.sh](resnap.sh)
 
 ## Troubleshooting
 
