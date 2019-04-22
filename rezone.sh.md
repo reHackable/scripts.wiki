@@ -1,6 +1,6 @@
 > [Source](https://github.com/reHackable/scripts/blob/master/host/rezone.sh)
 
-reZone is a small script that can set the timezone of your reMarkable according to the host, or specified timezone.
+reZone is a small script that can set the timezone of your reMarkable according to that the host, or any other specified timezone.
 This is achieved trough SSH by replacing the environmental `TZ` variable in `/etc/profile`.
 
 ### Dependencies
