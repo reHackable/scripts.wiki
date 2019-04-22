@@ -2,7 +2,7 @@
 
 > Note: In order for this script to work, the reMarkable web interface must be enabled first under `Device Settings > Storage`
 
-rePush serves as a tool that can transfer one or more documents from the command line.
+rePush serves as a tool that can quickly transfer documents to the remarkable from the command line.
 
 ### Dependencies
 
