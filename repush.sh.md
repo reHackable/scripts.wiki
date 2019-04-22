@@ -68,7 +68,7 @@ $ bash repush.sh -o /Folder 1.pdf 2.pdf
 
 **Q**: Do I have to create a directory prior pushing files to it?
 
-**A**: Yes, at the moment repush will not establish a new directory if it isn't already present. Attempting to push to a directory that hasn't been created yet will fail.
+**A**: Yes, at the moment repush will not establish a new directory if it isn't already present. Attempting to push to a directory that hasn't been created yet, will fail.
 
 Implementing this feature could require significant effort due to the fact the the WebUI does not provide an option to create a new directory. None of the current maintainers see this flaw to be significant enough to consider an implementation any time soon. Although we will gladly accept code contributions that would implement this feature.
 
