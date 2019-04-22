@@ -1,6 +1,6 @@
 > [Source](https://github.com/reHackable/scripts/blob/master/host/resnap.sh)
 
-resnap takes a snapshot of the current display on the reMarkable.
+reSnap takes a snapshot of the current display on the reMarkable.
 It copies `/dev/fb0` from the reMarkable to the host machine and uses ImageMagick to convert to an image.
 
 ### Dependencies
