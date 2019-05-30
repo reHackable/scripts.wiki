@@ -15,6 +15,7 @@ Host scripts are meant to be executed on the host device and will frequently req
 - [retext.sh](retext.sh)
 - [reclean.sh](reclean.sh)
 - [resnap.sh](resnap.sh)
+- [webui_invincibility.sh](webui_invincibility.sh)
 
 ## Troubleshooting
 
