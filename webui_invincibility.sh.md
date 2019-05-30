@@ -2,7 +2,7 @@
 
 As of OS version 1.7.1.3 the device disables the Web Interface setting at every device boot. To many users this may be an obnoxious implementation/flaw as a vast number of community reMarkable scripts, including our [repush](https://github.com/reHackable/scripts/wiki/repush.sh) and [repull](https://github.com/reHackable/scripts/wiki/repull.sh) scripts, rely on the WebUI. The webui_invincibility script patches the reMarkable's interface, xochitl, to prevent the device from disabling the WebUI.
 
-**NOTE:** Due to the way this patch works, the WebUI switch can no longer be turned off from the settings once it has been turned on. To turn off the WebUI again, one must either set the `WebInterfaceEnabled` property in `/.config/remarkable/xochitl.conf` to `false` or simply undo the patch using the `-u` option of this script.
+**NOTE:** Due to the way this patch works, the WebUI switch can no longer be turned off from the settings once it has been turned on. To turn off the WebUI again, one must either set the `WebInterfaceEnabled` property in `/.config/remarkable/xochitl.conf` to `false` and restart xochitl, or simply undo the patch using the `-u` option of this script.
 
 **NOTE:** Do not attempt to use this patch on a different OS version than 1.7.1.3
 
