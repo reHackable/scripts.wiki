@@ -54,7 +54,7 @@ $ bash repush.sh -u xochitl_backup
 
 **Q**: How do I undo the patches?
 
-**A**: You can undo the patches by running the patcher with the `-u` option. This option demands a original xochitl binary for OS version 1.7.1.3 which should be the backup was made when the device was patched.
+**A**: You can undo the patches by running the patcher with the `-u` option. This option demands a original xochitl binary for OS version 1.7.1.3 which should be the backup that was made when the device was patched.
 
 ### Issues
 
