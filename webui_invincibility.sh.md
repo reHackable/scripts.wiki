@@ -158,7 +158,7 @@ cmp r0, 1
 
 We can do that by right clicking the instruction, and selecting `Edit > Instruction`:
 
-![](webui_4.png)
+![](webui4.png)
 
 By doing this change, we will ALWAYS check if `WebInterfaceEnabled` property is set to `true`. If it isn't `true` it will simply be set to the state dictated by the parameter `r5`, which can be `0` or `1`.
 
