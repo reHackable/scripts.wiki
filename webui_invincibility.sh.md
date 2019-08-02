@@ -177,7 +177,7 @@ The md5 sums should differ.
 With the patched xochitl binary, all that's left to do is to replace the xochitl binary on the device with the patched one. To do so, you must first stop the xochitl service:
 
 ```
-$ ssh root@10.11.99.1 "systemctl stop xochitl
+$ ssh root@10.11.99.1 "systemctl stop xochitl"
 ```
 
 Now it's time to push the patched xochitl binary
@@ -189,7 +189,7 @@ $ scp xochitl root@10.11.99.1:/usr/bin/xochitl
 Finally, restart the xochitl service and hope that all went well:
 
 ```
-$ ssh root@10.11.99.1 "systemctl restart xochitl
+$ ssh root@10.11.99.1 "systemctl restart xochitl"
 ```
 
 The patches should now be applied and your WebUI should no longer be turning off after enabling it!
@@ -199,7 +199,7 @@ If anything went wrong (ex. xochitl is crashing), then stop the xochtil service 
 ```
 $ ssh root@10.11.99.1 "systemctl stop xochitl"
 $ scp xochitl_backup root@10.11.99.1:/usr/bin/xochitl
-$ ssh root@10.11.99.1 "systemctl restart xochitl
+$ ssh root@10.11.99.1 "systemctl restart xochitl"
 ```
 
 ### Issues
