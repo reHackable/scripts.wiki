@@ -109,7 +109,7 @@ Now open [cutter](https://github.com/radareorg/cutter), and drag the xochitl bin
 
 We begin by searching for the `WebInterfaceEnabled` string by going to the Strings tab. You will find multiple strings, however, the one we're looking for resides in the `.rodata` section and begins with a capital letter.
 
-![](webui_1.png)
+![](webui_.png)
 
 As seen from the image above, this string is stored at offset/address`0x00258514` in our case. Thus, we must find the functions that reference this address.
 
