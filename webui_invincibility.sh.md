@@ -103,13 +103,13 @@ $ cp xochitl xochitl-backup
 
 Now open [cutter](https://github.com/radareorg/cutter), and drag the xochitl binary into the "Open File" menu. In the load options, enable `Load in write mode (-w)` and set the Level to `Auto-Analysis Experimental (aaaa)`. Setting the level to `aaaa` is very important, as `aaa` does not find the `WebInterfaceEnabled` string that we will be searching for to find the function responsible for setting the WebUI.
 
-![](webui_invincibility_img/0.png)
+![](webui_0.png)
 
 #### Finding the function responsible for setting the WebUI
 
 We begin by searching for the `WebInterfaceEnabled` string by going to the Strings tab. You will find multiple strings, however, the one we're looking for resides in the `.rodata` section and begins with a capital letter.
 
-![](webui_invincibility_img/1.png)
+![](webui_1.png)
 
 As seen from the image above, this string is stored at offset/address`0x00258514` in our case. Thus, we must find the functions that reference this address.
 
@@ -128,7 +128,7 @@ axt @ 0x00258514
 
 This will spit out which functions reference the `WebInterfaceEnabled` string:
 
-![](webui_invincibility_img/2.png)
+![](webui_2.png)
 
 In our example, the functions `fcn.001beed8` and `fcn.001bf3ec` reference this string. We must now inspect these functions and determine which one is responsible for setting the WebInterface.
 
@@ -136,7 +136,7 @@ To inspect the functions, type their names into the search bar, or as they call 
 
 The graph of the function should match this one:
 
-![](webui_invincibility_img/3.png)
+![](webui_3.png)
 
 Once the correct function has been found, it is time to patch it!
 
@@ -158,7 +158,7 @@ cmp r0, 1
 
 We can do that by right clicking the instruction, and selecting `Edit > Instruction`:
 
-![](webui_invincibility_img/4.png)
+![](webui_4.png)
 
 By doing this change, we will ALWAYS check if `WebInterfaceEnabled` property is set to `true`. If it isn't `true` it will simply be set to the state dictated by the parameter `r5`, which can be `0` or `1`.
 
