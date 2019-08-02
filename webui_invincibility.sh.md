@@ -66,7 +66,7 @@ $ bash repush.sh -u xochitl_backup
 - 1.7.2.3: https://drive.google.com/open?id=1nGpQt6Plugkwf9U-Gh7TI_aXmmeVfr_M
 - 1.7.1.3: https://drive.google.com/open?id=1hGcVTnG2aJ6rLoex5MW7K-To0P552emv
 
-**Q**: Do the patches remain once the device has been updated
+**Q**: Do the patches remain once the device has been updated?
 
 **A**: No, after an update the root filesystem of the reMarkable is wiped and all changes applied to the xochitl binary are lost.
 
