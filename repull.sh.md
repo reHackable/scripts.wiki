@@ -10,6 +10,19 @@ A host sided script that can download documents and directories from the reMarka
 - [ssh](https://www.openssh.com/)
 - [nc](https://en.wikipedia.org/wiki/Netcat)
 
+### Installation
+
+To obtain the latest copy of the script:
+```
+$ wget https://github.com/reHackable/scripts/raw/master/host/repull.sh
+```
+
+If desired, one may opt to copy the script to a path defined in the `$PATH` variable (such as `/usr/local/bin/` so that it can be executed directly from the commandline:
+```
+# cp repull.sh /usr/local/bin
+# chmod +x /usr/local/bin/repull.sh
+```
+
 ### Usage:
 ```
 Usage: repull.sh [-v] [-h] [-d] [-o out] [-r ip] [-p port] path [path ...]
