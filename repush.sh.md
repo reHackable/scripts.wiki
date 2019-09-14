@@ -15,6 +15,10 @@ rePush serves as a tool that can quickly transfer documents to the remarkable fr
 * PDF
 * EPUB
 
+### Video Tutorial
+
+A video tutorial on how to install and use repush can be found [here](https://www.youtube.com/watch?v=w9L6C-F2iZY)
+
 ### Installation
 
 To obtain the latest copy of the script:
