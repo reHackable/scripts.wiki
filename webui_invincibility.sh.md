@@ -6,9 +6,10 @@ As of OS version 1.7.0.1 the device disables the Web Interface setting at every 
 
 Due to the way this patch works, the WebUI switch can no longer be turned off from the settings once it has been turned on. To turn off the WebUI again, one must either set the `WebInterfaceEnabled` property in `/.config/remarkable/xochitl.conf` to `false` and restart xochitl, or simply undo the patch using the `-u` option of this script.
 
-**Do not attempt to use this patch on a different OS version than 1.7.2.3**
+**Do not attempt to use this patch on a different OS version than 1.8.1.1**
 
  You can find patches for older xochitl versions here:
+- 1.7.2.3: https://github.com/reHackable/scripts/blob/8b963c6f88cd122707e46a21eeffaf46da79c15e/host/webui_invincibility.sh
 - 1.7.0.1: https://gist.github.com/CTXz/4adc40b96465ee64542d14581dae18a4
 - 1.7.1.3: https://github.com/reHackable/scripts/blob/ac71d094b4212df1680124688ec001f212ab2bd6/host/webui_invincibility.sh
 
@@ -63,6 +64,7 @@ $ bash repush.sh -u xochitl_backup
 
 **A**: You can undo the patches by running the patcher with the `-u` option. This option demands a original xochitl binary which should have been backed up when the device was patched. Should you have lost your backup you can obtain backups of the xochitl binary here:
 
+- 1.8.1.1: https://drive.google.com/open?id=1_vuGKcdBMkW8asU2vDeqrpJxaFRwOj7d
 - 1.7.2.3: https://drive.google.com/open?id=1nGpQt6Plugkwf9U-Gh7TI_aXmmeVfr_M
 - 1.7.1.3: https://drive.google.com/open?id=1hGcVTnG2aJ6rLoex5MW7K-To0P552emv
 
