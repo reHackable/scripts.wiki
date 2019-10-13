@@ -64,6 +64,12 @@ $ bash repush.sh -o /Folder 1.pdf 2.pdf
 
 ### FAQ
 
+**Q**: How do I save my SSH password so that I don't have to enter it every time?
+
+**A**: You can set up an SSH key. See the "Setting up ssh-keys" section on the reMarkable wiki SSH page.
+
+---
+
 **Q**: Where do I obtain the device's IP in order to push remotely?
 
 **A**: On your remarkable, go to `Device Settings > About` and go to the `Copyrights and licenses` tab. From there go to `General Information`. The remote IP address will be listed at the bottom of the text (The IP address that isn't `10.11.99.1`).
